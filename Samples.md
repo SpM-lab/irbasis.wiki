@@ -22,16 +22,14 @@ def _composite_leggauss(deg, section_edges):
     x_loc, w_loc = numpy.polynomial.legendre.leggauss(deg)
 
     ns = len(section_edges)-1
-    x = []
-    w = []
+    x = numpy.zeros((ns, deg))
+    w = numpy.zeros((ns, deg))
     for s in range(ns):
         dx = section_edges[s+1] - section_edges[s]
         x0 = section_edges[s]
-        x.extend(((dx/2)*(x_loc+1)+x0).tolist())
-        w.extend((w_loc*(dx/2)).tolist())
-
-    return numpy.array(x), numpy.array(w)
-
+        x[s, :] = (dx/2)*(x_loc+1) + x0
+        w[s, :] = w_loc*(dx/2)
+    return x.reshape((ns*deg)), w.reshape((ns*deg))
 
 class transformer(object):
     def __init__(self, basis, beta):
@@ -59,7 +57,7 @@ class transformer(object):
 if __name__ == "__main__":
     # Fermion, Lambda = 1000.0
     beta = 100.0
-    basis = irbasis.load("F",  1000.0)
+    basis = irbasis.load('F',  1000.0)
     Nl = basis.dim()
 
     trans = transformer(basis, beta)
@@ -69,6 +67,5 @@ if __name__ == "__main__":
     for l in range(Nl - 1):
         assert numpy.abs(gl[l]) < 1e-8
     assert numpy.abs(gl[-1] - numpy.sqrt(beta / 2)) < 1e-8
-
 
 ```
