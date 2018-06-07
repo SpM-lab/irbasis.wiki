@@ -54,18 +54,21 @@ class transformer(object):
 
         return numpy.sqrt(self._beta / 2) * numpy.dot(gtau_smpl[:, :], self._u_smpl[:, 0:nl]).reshape((nl))
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     # Fermion, Lambda = 1000.0
     beta = 100.0
-    basis = irbasis.load('F',  1000.0)
+    Lambda = 1000.0
+    basis = irbasis.load('F',  Lambda)
     Nl = basis.dim()
 
     trans = transformer(basis, beta)
+
+    # Transform the highest-order basis function to IR basis (trivial case)
     gtau = lambda tau: basis.ulx(Nl - 1, 2 * tau / beta - 1)
     gl = trans.compute_gl(gtau, Nl)
 
-    for l in range(Nl - 1):
-        assert numpy.abs(gl[l]) < 1e-8
+    assert numpy.all(numpy.abs(gl[:-1]) < 1e-8)
     assert numpy.abs(gl[-1] - numpy.sqrt(beta / 2)) < 1e-8
+
 
 ```
