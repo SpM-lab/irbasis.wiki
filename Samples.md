@@ -66,9 +66,10 @@ if __name__ == '__main__':
     # Transform the highest-order basis function to IR basis (trivial case)
     gtau = lambda tau: basis.ulx(Nl - 1, 2 * tau / beta - 1)
     gl = trans.compute_gl(gtau, Nl)
+    for l in range(Nl):
+        print(l, gl[l])
 
     assert numpy.all(numpy.abs(gl[:-1]) < 1e-8)
     assert numpy.abs(gl[-1] - numpy.sqrt(beta / 2)) < 1e-8
-
 
 ```
