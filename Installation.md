@@ -10,7 +10,8 @@ You can load irbasis and use the full functionality.
 Alternatively, you can install the irbasis library via pip like this. This package contains the data file (irbasis.h5) as well.
 
 ```
-pip install irbasis
+python -mpip install -U pip
+python -mpip install -U irbasis
 ```
 
 # C++
