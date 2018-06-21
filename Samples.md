@@ -1,5 +1,5 @@
 # Python
-## Compute expansion coefficients using composite Gauss-Legendre quadrature
+## Computing expansion coefficients using composite Gauss-Legendre quadrature
 The breaking points of Gauss-Legendre quadrature are those of the piecewise polynomials representing the basis functions.
 
 ```python
