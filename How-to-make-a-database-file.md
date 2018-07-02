@@ -1,8 +1,8 @@
 In this page, the procedure to update the database is explained.
 
-1. Make a reference data by using [irlib](https://github.com/SpM-lab/irlib).
+1. Compute the solution of the basis functions, and make a reference data by using [irlib](https://github.com/SpM-lab/irlib).
 
-It is convenient to use a sample script [generate.py](https://github.com/SpM-lab/irlib/tree/master/samples/np8) in ``irlib``  to generate the reference data. 
+It is convenient to use a sample script [generate.py](https://github.com/SpM-lab/irlib/tree/master/samples/np8) in ``irlib``  to compute basis functions and generate a reference data. 
 
 For example, the following script will make ``basis_f-mp-Lambda10000.0.txt``. 
 
