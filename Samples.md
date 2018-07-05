@@ -1,8 +1,7 @@
 # Calculation example 
-In this sample, we demonstrate how to use irbasis database and compute expansion coefficients of a given imaginary-time Green's function.
-The technical details are given in Appendix B of N. Chikano et al. arXiv:*****.
-In particular, we expand the second basis function for tau (i.e., l = 1).
-The parameters are beta = 100, Lambda = 1000.
+In this sample, we demonstrate how to use irbasis database. irbasis is available in Python and C++.
+irbasis can calculate the IR basis functions, its Fourier transform, the derivation and corresponding singular values.
+
 
 # Python 
 You can download Python file [spi.py](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
