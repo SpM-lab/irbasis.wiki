@@ -16,4 +16,4 @@ Each group sets must have the structure as follows:
 | vly/ns          | _int_                         | Number of sections for y ∈ [0, 1] (= <img src="http://mathurl.com/yalbclw8.png" /> ).               |
 | vly/data        | <img src="http://mathurl.com/ycmm43vl.png" /> | Coefficients of the piece-wise polynomials for <img src="http://mathurl.com/y7ns342g.png" />.    |
 
-Please see the reference  N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka (in preparation) for details to reconstruct of IR basis functions.
+Please see the reference written by N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka (in preparation) for details to reconstruct of IR basis functions.
