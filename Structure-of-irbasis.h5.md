@@ -1,6 +1,6 @@
 The file format of the database `irbasis.h5` is HDF5.
 IR basis sets for different parameter sets are stored in different HDF5 groups.
-Each group sets must have the structure as follows 
+Each group sets must have the structure as follows:
 
 
 | Dataset         | Type and dimensions         | Description                                               |
@@ -15,3 +15,5 @@ Each group sets must have the structure as follows
 | vly/np          | _int_                         | Degree of the piece-wise polynomials for <img src="http://mathurl.com/y7ns342g.png" /> (= <img src="http://mathurl.com/y7whxk9u.png" />).  |
 | vly/ns          | _int_                         | Number of sections for y ∈ [0, 1] (= <img src="http://mathurl.com/yalbclw8.png" /> ).               |
 | vly/data        | <img src="http://mathurl.com/ycmm43vl.png" /> | Coefficients of the piece-wise polynomials for <img src="http://mathurl.com/y7ns342g.png" />.    |
+
+See details for CPC paper () to reconstruct of IR basis functions.
