@@ -15,4 +15,4 @@ N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka, unpublished.
 * [[Installation]]
 * [[Samples]]
 * [[How to make a database file]]
-* [[Structure of a database file ]]
+* [[Structure of irbasis.h5 ]]
