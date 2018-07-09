@@ -12,7 +12,7 @@ python api.py
 ```
 
 # C++
-You can download Python file [spi.cpp](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
+You can download Python file [api.cpp](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
 and save it to your working directory.
 Note that the hdf5 file is required when you compile spi.cpp. so you should type the following statement(see [compile.sh](https://github.com/SpM-lab/irbasis/blob/master/sample/compile.sh))
 ```C++
