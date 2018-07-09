@@ -4,11 +4,11 @@ irbasis can calculate the IR basis functions, its Fourier transform, the derivat
 
 
 # Python 
-You can download Python file [spi.py](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
+You can download Python file [api.py](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
 and save it to your working directory.
 Then, type the following statement
 ```python
-python spi.py
+python api.py
 ```
 
 # C++
