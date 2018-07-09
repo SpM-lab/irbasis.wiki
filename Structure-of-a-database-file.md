@@ -1,3 +1,8 @@
+The file format of the database `irbasis.h5` is HDF5.
+IR basis sets for different parameter sets are stored in different HDF5 groups.
+Each group sets must have the structure as follows 
+
+
 | Dataset         | Type and dimensions         | Description                                               |
 |-----------------|-----------------------------|-----------------------------------------------------------|
 | info/Lambda     | _double_                      | Dimensionless parameter <img src="http://mathurl.com/y95dpdzk.png" />.                             |
