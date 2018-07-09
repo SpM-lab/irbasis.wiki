@@ -14,4 +14,4 @@ N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka, unpublished.
 ## Contents
 * [[Installation]]
 * [[Samples]]
-* [[How to make Sample]]
+* [[How to make a database file]]
