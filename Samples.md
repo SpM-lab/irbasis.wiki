@@ -3,11 +3,12 @@ The irbasis database is available in Python and C++.
 irbasis can calculate the IR basis functions, its Fourier transform, the derivatives and corresponding singular values.
 
 
-# Simple calculation samples(Python, C++)
+# Usage of interface (Python, C++)
 ## Python
-You can download Python file [api.py](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
+You can download [api.py](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
 and save it to your working directory.
 Then, type the following statement
+
 ```python
 python api.py
 ```
@@ -15,12 +16,15 @@ python api.py
 ## C++
 You can download Python file [api.cpp](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
 and save it to your working directory.
-Note that the hdf5 file is required when you compile api.cpp. so you should type the following statement(see [compile.sh](https://github.com/SpM-lab/irbasis/blob/master/sample/compile.sh))
-```C++
+You can build the sample program as follows (see [compile.sh](https://github.com/SpM-lab/irbasis/blob/master/sample/compile.sh)).
+
+```c++
 g++ api.cpp -I /usr/local/include -L /usr/local/lib -lhdf5 -DNDEBUG -O3
 ```
 
-# Plotting the IR basis function(Python)
+When running the executable, irbasis.h5 must exist in your working directory.
+
+# Plotting the IR basis function (Python)
 This sample code [uv.py](https://github.com/SpM-lab/irbasis/blob/master/sample/uv.py) plots the IR basis functions u(x) and v(y) for Lambda = 1000 and fermions.
 ![Fig](./images/u.png)
 ![Fig](./images/v.png)
