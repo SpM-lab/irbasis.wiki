@@ -23,8 +23,8 @@ g++ api.cpp -I /usr/local/include -L /usr/local/lib -lhdf5 -DNDEBUG -O3
 
 # Plotting the IR basis function(Python)
 A sample code [uv.py](https://github.com/SpM-lab/irbasis/blob/master/sample/uv.py) plots the IR basis function in x and y space u(x) and v(y).
-![Fig](https://github.com/SpM-lab/irbasis/wiki/Samples/u.pdf)
-![Fig](https://github.com/SpM-lab/irbasis/wiki/samples/v.pdf)
+![Fig](./images/u.png)
+![Fig](./images/v.png)
 
 # Computing expansion coefficients by numerical integration(Python)
 In this sample, we demonstrate how to compute expansion coefficients of a given imaginary-time Green's function.
