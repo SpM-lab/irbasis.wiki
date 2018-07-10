@@ -14,7 +14,7 @@ python api.py
 ```
 
 ## C++
-You can download Python file [api.cpp](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
+You can download [api.cpp](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
 and save it to your working directory.
 You can build the sample program as follows (see [compile.sh](https://github.com/SpM-lab/irbasis/blob/master/sample/compile.sh)).
 
