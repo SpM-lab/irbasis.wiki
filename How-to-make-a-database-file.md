@@ -15,11 +15,22 @@ import irlib
 # Compute basis functions very accurately
 
 max_dim = 1000
+
+# Cut off for singular values
 cutoff = 1e-8
+
+# Relative accuracy for basis functions
 r_tol = 1e-8
+
 verbose = True
+
+# Initial value of bits (will be increased automatically if necessary)
 prec = 64
+
+# Number of piecewise polynomials for each section
 n_local_poly = 8
+
+# Degree of Gauss-Legendre quadrature used in evaluating kernel matrix elements (recommended n_gl_node > 2 * n_local_poly)
 n_gl_node = 24
 
 ## Construct basis
