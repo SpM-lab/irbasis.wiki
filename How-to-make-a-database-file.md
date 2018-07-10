@@ -67,11 +67,11 @@ The optional arguments of ``make_h5.py`` are
   -o OUTPUTFILE, --output OUTPUTFILE
                         Path to output hdf5 file. (default: irbasis.h5)
   -i INPUTFILE, --input INPUTFILE
-                        Path to input file. (essential)
+                        Path to input file. (mandatory)
   -l LAMBDA, --lambda LAMBDA
-                        Value of lambda. (essential)
+                        Value of lambda. (mandatory)
   -p PREFIX, --prefix PREFIX
-                        Data will be stored in this HF5 group. (essential)
+                        Data will be stored in this HF5 group. (mandatory)
 ```
 
 For example, you can update/create ``irbasis.h5`` by using the following command.
