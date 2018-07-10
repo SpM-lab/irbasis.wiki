@@ -17,7 +17,7 @@ import irlib
 max_dim = 1000
 
 # Cut off for singular values
-cutoff = 1e-8
+cutoff = 1e-12
 
 # Relative accuracy for basis functions
 r_tol = 1e-8
