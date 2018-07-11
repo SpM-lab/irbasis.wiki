@@ -43,3 +43,6 @@ make test
 ```
 
 For more details, refer to [our configuration file for Travis CI](https://github.com/SpM-lab/irbasis/blob/master/.travis.yml).
+
+# Building a wheel for Python [only for developers and advanced users]
+Refer to [our configuration file for Travis CI](https://github.com/SpM-lab/irbasis/blob/master/.travis.yml).
