@@ -1,6 +1,6 @@
 # Python
 
-You need to install only a few standard scientific libraries (such as numpy, scipy, h5py) shown in [our PyPI project page](https://pypi.org/project/irbasis/).
+You need to install only a few standard scientific libraries (such as numpy, h5py) shown in [our PyPI project page](https://pypi.org/project/irbasis/).
 If you install irbasis through pip, pip will take care of these dependencies properly.
 
 We strongly recommend to install the irbasis library using the standard Python package system.
