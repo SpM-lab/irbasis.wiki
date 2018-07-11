@@ -1,0 +1,13 @@
+We kindly ask you to cite the following papers:
+* N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka, unpublished.<br>
+Description of the library
+* H. Shinaoka, J. Otsuki, M. Ohzeki, K. Yoshimi<br>
+<a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.035147">Phys. Rev. B <b>96</b>, 035147 (2017)</a><br>
+<a href="http://arxiv.org/abs/1702.03054">Preprint (arXiv:1702.03054, Condensed Matter).</a><br>
+The original paper of IR basis functions
+
+Please also cite the following papers if you find them relevant:
+* N. Chikano, J. Otsuki, H. Shinaoka<br>
+<a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.98.035104">Phys. Rev. B <b>98</b>, 035104 (2018)</a><br>
+<a href="https://arxiv.org/abs/1803.07257">Preprint (arXiv:1803.07257, Condensed Matter).</a><br>
+Convergence properties of the IR basis functions and algorithm for computing basis functions
