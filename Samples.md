@@ -35,9 +35,11 @@ The technical details are given in Appendix B of N. Chikano et al. arXiv:*****.
 
 The parameters are beta = 100, Lambda = 1000 with fermions. You can simply download [gl.py](https://github.com/SpM-lab/irbasis/blob/master/sample/gl.py)
 and save it to your directory. Then, type
+
 """python
 python gl.py 
 """
+
 This python file draws the figure which plots the absolute value of expansion coefficients G_l with respect to l.
 
 # Converting IR to Matsubara representation(Python)
@@ -46,13 +48,15 @@ The parameters are beta = 100, Lambda = 1000 with fermions.
  
 You can simply download [giwn.py](https://github.com/SpM-lab/irbasis/blob/master/sample/giwn.py)
 and save it to your directory. Then, type
-"""python
+
+```python
 python giwn.py 
-"""
+```
+
 This python file draws the figure which plots the exact G(i\omega_n) and converted G(I\omega_n) from IR.
 The former is calculated from G(I\omega_n) = 1/(I\omega_n - pole). 
 
-#A
+# A
 In particular, we expand the second basis function for tau (i.e., l = 1).
 The parameters are beta = 100, Lambda = 1000.
 
