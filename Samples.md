@@ -26,6 +26,7 @@ When running the executable, irbasis.h5 must exist in your working directory.
 
 # Plotting the IR basis function (Python)
 This sample code [uv.py](https://github.com/SpM-lab/irbasis/blob/master/sample/uv.py) plots the IR basis functions u(x) and v(y) for Lambda = 1000 and fermions.
+
 ![Fig](./images/u.png)
 ![Fig](./images/v.png)
 
@@ -41,6 +42,7 @@ python gl.py
 ```
 
 This python file draws the figure which plots the absolute value of expansion coefficients G_l with respect to l.
+
 ![Fig](./images/gl.png)
 
 # Converting data from imaginary-time domain to Matsubara frequency via IR(Python)
@@ -56,4 +58,5 @@ python giwn.py
 
 This python file draws the figure which plots the exact G(i\omega_n) and converted G(I\omega_n) from imaginary-time domain.
 The former is calculated by G(I\omega_n) = 1/(I\omega_n - pole). 
+
 ![Fig](./images/Giw.png)
