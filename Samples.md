@@ -30,7 +30,7 @@ This sample code [uv.py](https://github.com/SpM-lab/irbasis/blob/master/sample/u
 ![Fig](./images/v.png)
 
 # Computing expansion coefficients by numerical integration(Python)
-In this sample, we demonstrate how to compute expansion coefficients of a given imaginary-time Green's function.
+In this sample, we demonstrate how to compute expansion coefficients of a given imaginary-time Green's function. We choose the insulator spectrum with the pole at \omega = 1 as the model.
 The technical details are given in Appendix B of N. Chikano et al. arXiv:*****.
 In particular, we expand the second basis function for tau (i.e., l = 1).
 The parameters are beta = 100, Lambda = 1000.
