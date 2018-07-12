@@ -1,0 +1,19 @@
+The file format of the database `irbasis.h5` is HDF5.
+IR basis sets for different parameter sets are stored in different HDF5 groups.
+Each group sets must have the structure as follows:
+
+
+| Dataset         | Type and dimensions         | Description                                               |
+|-----------------|-----------------------------|-----------------------------------------------------------|
+| info/Lambda     | _double_                      | Dimensionless parameter <img src="http://mathurl.com/y95dpdzk.png" />.                             |
+| info/dim        | _int_                         | Number of basis functions and singular values (_dim_).      |
+| info/statistics | _int_                         | Statistics (1 for fermions and 0 for bosons).             |
+| sl              | _double_  (_dim_)                | Singular values <img src="http://mathurl.com/y7sd9p8p.png" /> .                                     |
+| ulx/np          | _int_                         | Degree of the piece-wise polynomials for <img src="http://mathurl.com/yc8dkmjl.png" /> (= <img src="http://mathurl.com/ybypbune.png" />). |
+| ulx/ns          | _int_                         | Number of sections for x ∈ [0, 1] (= <img src="http://mathurl.com/yb3f254b.png" /> ).               |
+| ulx/data        | <img src="http://mathurl.com/y6wssa38.png" />| Coefficients of the piece-wise polynomials for <img src="http://mathurl.com/yc8dkmjl.png" />.   |
+| vly/np          | _int_                         | Degree of the piece-wise polynomials for <img src="http://mathurl.com/y7ns342g.png" /> (= <img src="http://mathurl.com/y7whxk9u.png" />).  |
+| vly/ns          | _int_                         | Number of sections for y ∈ [0, 1] (= <img src="http://mathurl.com/yalbclw8.png" /> ).               |
+| vly/data        | <img src="http://mathurl.com/ycmm43vl.png" /> | Coefficients of the piece-wise polynomials for <img src="http://mathurl.com/y7ns342g.png" />.    |
+
+Please see the reference written by N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka (in preparation) for details to reconstruct of IR basis functions.
