@@ -30,8 +30,29 @@ This sample code [uv.py](https://github.com/SpM-lab/irbasis/blob/master/sample/u
 ![Fig](./images/v.png)
 
 # Computing expansion coefficients by numerical integration(Python)
-In this sample, we demonstrate how to compute expansion coefficients of a given imaginary-time Green's function. We choose the insulator spectrum with the pole at \omega = 1 as the model.
+In this sample, we demonstrate how to compute expansion coefficients of a given imaginary-time Green's function G_l. We choose the insulator-like spectrum with the pole at \omega = 2 as the model.
 The technical details are given in Appendix B of N. Chikano et al. arXiv:*****.
+
+The parameters are beta = 100, Lambda = 1000 with fermions. You can simply download [gl.py](https://github.com/SpM-lab/irbasis/blob/master/sample/gl.py)
+and save it to your directory. Then, type
+"""python
+python gl.py 
+"""
+This python file draws the figure which plots the absolute value of expansion coefficients G_l with respect to l.
+
+# Converting IR to Matsubara representation(Python)
+In this sample, we demonstrate how to transform an imaginary-time Green function to one with the Matsubara frequency i\omega_n. We choose the insulator-like spectrum with the pole at \omega = 2 as the model.
+The parameters are beta = 100, Lambda = 1000 with fermions.
+ 
+You can simply download [giwn.py](https://github.com/SpM-lab/irbasis/blob/master/sample/giwn.py)
+and save it to your directory. Then, type
+"""python
+python giwn.py 
+"""
+This python file draws the figure which plots the exact G(i\omega_n) and converted G(I\omega_n) from IR.
+The former is calculated from G(I\omega_n) = 1/(I\omega_n - pole). 
+
+#A
 In particular, we expand the second basis function for tau (i.e., l = 1).
 The parameters are beta = 100, Lambda = 1000.
 
