@@ -42,7 +42,7 @@ python gl.py
 
 This python file draws the figure which plots the absolute value of expansion coefficients G_l with respect to l.
 
-# Converting data from IR to Matsubara frequency(Python)
+# Converting data from imaginary-time domain to Matsubara frequency via IR(Python)
 In this sample, we demonstrate how to transform an imaginary-time Green function to one with the Matsubara frequency i\omega_n. We choose the insulator-like spectrum with the pole at \omega = 2 as the model.
 The parameters are beta = 100, Lambda = 1000 with fermions.
  
@@ -53,6 +53,5 @@ and save it to your directory. Then, type
 python giwn.py 
 ```
 
-This python file draws the figure which plots the exact G(i\omega_n) and converted G(I\omega_n) from IR.
-The former is calculated from G(I\omega_n) = 1/(I\omega_n - pole). 
-
+This python file draws the figure which plots the exact G(i\omega_n) and converted G(I\omega_n) from imaginary-time domain.
+The former is calculated by G(I\omega_n) = 1/(I\omega_n - pole). 
