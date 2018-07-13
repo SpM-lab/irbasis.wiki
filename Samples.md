@@ -42,8 +42,8 @@ and save it to your directory. Then, type
 python giwn.py 
 ```
 
-This python file draws two figures as shown below. One plots the absolute value of expansion coefficients G_l with respect to l.
-Another plots the exact G(i\omega_n) and converted G(i\omega_n) from imaginary-time domain.
+This python file generates two figures as shown below. The upper figure plots the absolute value of expansion coefficients G_l with respect to l.
+The lower figure plots the exact G(i\omega_n) and G(i\omega_n) converted from G_l.
 The former is calculated by G(i\omega_n) = 1/(i\omega_n - pole). 
 
 ![Fig](./images/gl.png)
