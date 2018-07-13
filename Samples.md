@@ -43,7 +43,7 @@ python giwn.py
 ```
 
 This python file generates two figures as shown below. The upper figure plots the absolute value of expansion coefficients G_l with respect to l.
-The lower figure plots the exact G(i\omega_n) and G(i\omega_n) converted from G_l.
+The lower plots the exact G(i\omega_n) and G(i\omega_n) converted from G_l.
 The former is calculated by G(i\omega_n) = 1/(i\omega_n - pole). 
 
 ![Fig](./images/gl.png)
