@@ -2,6 +2,8 @@ In the following, we demonstrate how to use irbasis database.
 The irbasis database is available in Python and C++.
 irbasis can calculate the IR basis functions, its Fourier transform, the derivatives and corresponding singular values.
 
+**In the following, we assume that you have installed the irbasis Python library via pip.**
+If not, please modify the sample script files appropriately to specify the location of a database file (see a comments in api.py).
 
 # Usage of interface (Python, C++)
 ## Python
