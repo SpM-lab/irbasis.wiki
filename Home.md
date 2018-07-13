@@ -3,7 +3,7 @@
 ## Contents
 * [[Installation]]
 * [[Samples]]
-* [[Structure of irbasis.h5 ]]
 * [[Citation policy]]
+* [[Structure of irbasis.h5 ]]
 * [[How to make a database file]]
 * [[For developers]]
