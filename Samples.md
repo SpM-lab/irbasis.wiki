@@ -9,7 +9,7 @@ If not, please modify the sample script files appropriately to specify the locat
 ## Python
 You can download [api.py](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
 and save it to your working directory.
-Then, type the following statement
+Then, please run the following command
 
 ```python
 python api.py
