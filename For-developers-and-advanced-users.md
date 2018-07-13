@@ -1,5 +1,5 @@
 
-# Building unit tests [only for developers and advanced users]
+# Building unit tests
 You can build unit tests for C++ and Python using CMake.
 
 First, you can configure your build using CMake as follows.
@@ -19,7 +19,6 @@ make test
 ```
 
 For more details, refer to [our configuration file for Travis CI](https://github.com/SpM-lab/irbasis/blob/master/.travis.yml).
-
 
 # How to build & upload a wheel to PyPI
 
