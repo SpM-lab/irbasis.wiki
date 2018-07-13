@@ -6,4 +6,4 @@
 * [[Citation policy]]
 * [[Structure of irbasis.h5 ]]
 * [[How to make a database file]]
-* [[For developers]]
+* [[For developers and advanced users]]
