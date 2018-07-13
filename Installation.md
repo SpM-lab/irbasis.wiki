@@ -13,7 +13,8 @@ python -mpip install -U irbasis
 Alternatively, we can put [irbasis.py](https://github.com/SpM-lab/irbasis/blob/master/python/irbasis.py) and [irbasis.h5](https://github.com/SpM-lab/irbasis/blob/master/database/irbasis.h5) into your working directory.
 You can load irbasis and use the full functionality.
 
-If you want run sample Python scripts, please also install additional Python packages (scipy, matplotlib) using the following command.
+If you want run [sample Python scripts](Samples),
+please also install additional Python packages (scipy, matplotlib) using the following command.
 
 ```
 pip install scipy matplotlib
