@@ -32,7 +32,7 @@ This sample code [uv.py](https://github.com/SpM-lab/irbasis/blob/master/sample/u
 ![Fig](./images/u.png)
 ![Fig](./images/v.png)
 
-# Computing expansion coefficients by numerical integration(Python)
+# Some calculation samples(Python)
 In this sample, we demonstrate how to compute expansion coefficients of a given imaginary-time Green's function G_l and transform an imaginary-time Green function to one with the Matsubara frequency i\omega_n. We choose the insulator-like spectrum with the pole at \omega = 2 as the model. The technical details are given in Appendix B of N. Chikano et al. arXiv:*****. The parameters are beta = 100, Lambda = 1000 with fermions.
  
 You can simply download [giwn.py](https://github.com/SpM-lab/irbasis/blob/master/sample/giwn.py)
