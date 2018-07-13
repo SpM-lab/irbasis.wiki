@@ -16,7 +16,8 @@ python api.py
 ## C++
 You can download [api.cpp](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
 and save it to your working directory.
-You can build the sample program as follows (see [compile.sh](https://github.com/SpM-lab/irbasis/blob/master/sample/compile.sh)).
+After copying irbasis.hpp into the same directory,
+you can build the sample program as follows (see [compile.sh](https://github.com/SpM-lab/irbasis/blob/master/sample/compile.sh)).
 
 ```c++
 g++ api.cpp -I /usr/local/include -L /usr/local/lib -lhdf5 -DNDEBUG -O3
