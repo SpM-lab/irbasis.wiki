@@ -1,4 +1,4 @@
-We kindly ask you to cite the following papers:
+We kindly ask you to cite the following two papers:
 * N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka, unpublished.<br>
 Description of the library
 * H. Shinaoka, J. Otsuki, M. Ohzeki, K. Yoshimi<br>
