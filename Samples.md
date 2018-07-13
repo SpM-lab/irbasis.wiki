@@ -23,6 +23,7 @@ you can build the sample program as follows (see [compile.sh](https://github.com
 g++ api.cpp -I /usr/local/include -L /usr/local/lib -lhdf5 -DNDEBUG -O3
 ```
 
+Here, we assume that the header file and the library file of the HDF5 C library are installed into "/usr/local/include" and  "/usr/local/lib", respectively.
 When running the executable, irbasis.h5 must exist in your working directory.
 
 # Plotting the IR basis function (Python)
