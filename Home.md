@@ -1,7 +1,7 @@
 # Welcome to the irbasis wiki!
 
 For technical details, see our preprint:<br>
-"irbasis: Open-source database and software for intermediate-representation basis functions of imaginary-time Green's function"<br>
+_irbasis: Open-source database and software for intermediate-representation basis functions of imaginary-time Green's function_<br>
 Naoya Chikano, Kazuyoshi Yoshimi, Junya Otsuki, Hiroshi Shinaoka<br>
 [arXiv:1807.05237](https://arxiv.org/abs/1807.05237)
 
