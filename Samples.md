@@ -7,6 +7,12 @@ If not, please modify the sample script files appropriately to specify the locat
 
 **Some of sample Python scripts depend on scipy and matplotlib.**
 
+## Contents
+* [[Usage of interface (Python, C++)]]
+* [[Plotting the IR basis function (Python)]]
+* [[Transformation between representations (Python)]]
+
+
 # Usage of interface (Python, C++)
 ## Python
 You can download [api.py](https://github.com/SpM-lab/irbasis/blob/master/sample/api.py)
