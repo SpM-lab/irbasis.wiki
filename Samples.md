@@ -9,8 +9,8 @@ If not, please modify the sample script files appropriately to specify the locat
 
 ## Contents
 * [Usage of interface (Python, C++)](#usage-of-interface-python-c)
-* [Plotting the IR basis function (Python)](#plot)
-* [Transformation between representations (Python)](#transformation)
+* [Plotting the IR basis function (Python)](#plotting-the-ir-basis-function-python)
+* [Transformation between representations (Python)](#transformation-between-representations-python)
 
 
 # Usage of interface (Python, C++)
