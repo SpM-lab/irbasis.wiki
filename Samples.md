@@ -8,7 +8,7 @@ If not, please modify the sample script files appropriately to specify the locat
 **Some of sample Python scripts depend on scipy and matplotlib.**
 
 ## Contents
-* [Usage of interface (Python, C++)](#usage)
+* [Usage of interface (Python, C++)](#usage-of-interface-python-c)
 * [Plotting the IR basis function (Python)](#plot)
 * [Transformation between representations (Python)](#transformation)
 
