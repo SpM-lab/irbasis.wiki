@@ -1,5 +1,5 @@
 We kindly ask you to cite the following two papers:
-* N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka, arXiv:1807.05237.<br>
+* N. Chikano, K. Yoshimi, J. Otsuki, H. Shinaoka, [arXiv:1807.05237](https://arxiv.org/abs/1807.05237).<br>
 Description of the library
 * H. Shinaoka, J. Otsuki, M. Ohzeki, K. Yoshimi<br>
 <a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.035147">Phys. Rev. B <b>96</b>, 035147 (2017)</a><br>
