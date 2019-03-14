@@ -1,6 +1,6 @@
 # Available data
 The database file `irbasis.h5` in the git repository contains data for Lambda=10, 10<sup>2</sup>, 10<sup>3</sup>, 10<sup>4</sup>.<br>
-You can download [an extended database file](https://shinaoka.sakura.ne.jp/data/) containing data for Lambda = 10<sup>5</sup>, 10<sup>6</sup>, 10<sup>7</sup> additionally. 
+You can download [an extended database file](https://shinaoka.sakura.ne.jp/data/irbasis.h5) containing data for Lambda = 10<sup>5</sup>, 10<sup>6</sup>, 10<sup>7</sup> additionally. 
 
 # File format
 The file format of the database is HDF5.
