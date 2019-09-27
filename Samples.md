@@ -12,7 +12,7 @@ If not, please modify the sample script files appropriately to specify the locat
 * [Plotting the IR basis function (Python)](#plotting-the-ir-basis-function-python)
 * [Step by step examples (Python)](https://github.com/SpM-lab/irbasis/blob/master/sample/step_by_step_examples.ipynb)
 * [Transformation between representations (Python)](#transformation-between-representations-python)
-
+* [Sparse sampling (Python)](#sparse-sampling)
 
 # Usage of interface (Python, C++)
 ## Python
@@ -61,3 +61,6 @@ The former is calculated by G(i\omega_n) = 1/(i\omega_n - pole).
 
 ![Fig](./images/gl.png)
 ![Fig](./images/Giw.png)
+
+# Sparse sampling (Python)
+TO DO
