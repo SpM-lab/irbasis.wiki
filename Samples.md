@@ -63,4 +63,4 @@ The former is calculated by G(i\omega_n) = 1/(i\omega_n - pole).
 ![Fig](./images/Giw.png)
 
 # Sparse sampling
-Here is a [jupyter notebook](https://colab.research.google.com/drive/1oYri7sz9dqleI3_P4x3OAEJZBUXnJzLx?hl=ja) for demonstrating the sparse sampling for semicircular DOS.
+Here is a [jupyter notebook](https://colab.research.google.com/drive/1oYri7sz9dqleI3_P4x3OAEJZBUXnJzLx?hl=ja) which demonstrates the sparse sampling techniques proposed in [arXiv:1908.07575](https://arxiv.org/abs/1908.07575).
