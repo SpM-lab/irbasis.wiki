@@ -13,7 +13,7 @@ If not, please modify the sample script files appropriately to specify the locat
 * [Step by step examples (Python)](https://nbviewer.jupyter.org/github/SpM-lab/irbasis/blob/master/sample/step_by_step_examples.ipynb)
 * [Transformation between representations (Python)](#transformation-between-representations-python)
 * [Sparse sampling](#sparse-sampling)
-* [How to use from Julia](#Julia)
+* [How to use from Julia](#How-to-use-from-Julia)
 
 # Usage of interface (Python, C++)
 ## Python
