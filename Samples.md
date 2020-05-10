@@ -13,6 +13,7 @@ If not, please modify the sample script files appropriately to specify the locat
 * [Step by step examples (Python)](https://nbviewer.jupyter.org/github/SpM-lab/irbasis/blob/master/sample/step_by_step_examples.ipynb)
 * [Transformation between representations (Python)](#transformation-between-representations-python)
 * [Sparse sampling](#sparse-sampling)
+* [How to use from Julia](#Julia)
 
 # Usage of interface (Python, C++)
 ## Python
@@ -64,3 +65,7 @@ The former is calculated by G(i\omega_n) = 1/(i\omega_n - pole).
 
 # Sparse sampling
 Here is a [jupyter notebook](https://colab.research.google.com/drive/1oYri7sz9dqleI3_P4x3OAEJZBUXnJzLx?hl=ja) which demonstrates the sparse sampling techniques proposed in [arXiv:1908.07575](https://arxiv.org/abs/1908.07575).
+
+# How to use from Julia
+irbasis can be used from Julia through PyCall.jl.
+Here is [a jupyter notebook](https://nbviewer.jupyter.org/github/SpM-lab/irbasis/blob/master/sample/how_to_use_from_Julia.ipynb).
